@@ -1,0 +1,18 @@
+Find a sensitivity setup you can start testing in Free Fire. Choose your screen size, play style, and in-game slider range. The calculator suggests six values you can adjust before entering them manually in the game.
+
+BUILD A SETUP
+Choose Compact, Standard, or Large for your screen size. Pick Balanced, Close range, or Long range for the way you play, then match your in-game slider range of 0–100 or 0–200.
+
+TUNE ALL SIX VALUES
+Adjust General, Red dot, 2× scope, 4× scope, Sniper scope, and Free look separately. Copy the complete setup to your clipboard when you want to keep the values handy.
+
+KEEP THE SETUPS YOU USE
+Save named profiles on your device, reopen them to make changes, or start with one of three preset profiles. The tuning guide explains how to test changes one value at a time in training mode.
+
+WORKS OFFLINE
+Generate values, edit them, and manage profiles without an account or internet connection. The app contains no ads. Saved profiles stay on your device.
+
+Suggested values are starting points. How they feel depends on your device and preferences. The app does not change your game settings. Generator Sensitivitas FF PRO is an independent utility and is not affiliated with or endorsed by Garena.
+
+Developer: PT Deploy Dulu Pulang Nanti
+Support: seandyadryan2@gmail.com
